@@ -1,0 +1,15 @@
+# Compiled classes
+bin/
+*.class
+
+# macOS
+.DS_Store
+._*
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# SQLite database (local data, not code)
+*.db
+*.sqlite
