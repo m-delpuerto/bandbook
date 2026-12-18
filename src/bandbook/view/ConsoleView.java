@@ -14,7 +14,7 @@ public class ConsoleView implements View {
 
 	@Override
 	public void showWelcome() {
-		System.out.println(Messages.WELCOME);
+	    show(Messages.WELCOME);
 	}
 
 	@Override
@@ -24,12 +24,17 @@ public class ConsoleView implements View {
 
 	@Override
 	public void showMessage(String message) {
-		System.out.println(message);
+	    show(message);
 	}
 
 	@Override
 	public void showError(String message) {
-		System.out.println(Messages.error(message));
+	    show(Messages.error(message));
+	}
+
+	private void show(String text) {
+	    System.out.println(text);
+	    System.out.println();
 	}
 
 	@Override
@@ -40,6 +45,8 @@ public class ConsoleView implements View {
 	    if (line.isEmpty()) {
 	        return new String[0];
 	    }
+
+	    System.out.println();
 
 	    List<String> words = new ArrayList<>();
 	    Matcher matcher = WORD.matcher(line);
