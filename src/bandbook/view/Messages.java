@@ -38,4 +38,7 @@ public class Messages {
 	public static final String COMMAND_EXIT_DETAILS = "[e]xit";
 	public static final String COMMAND_EXIT_HELP = "terminate the program";
 	
+	public static final String error(String message) {
+		return ERROR.formatted(message);
+	}
 }
